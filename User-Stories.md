@@ -36,8 +36,20 @@
       * So that I can easily log out to keep my information secure.
 
 # Server
-### Placeholder
-### Placeholder
+### Create a server 
+
+* As a logged in user, I want to be able to create a server via a "+" button in the side bar. This opens a form with options to select the type of server to create. 
+  * While on any page of the site:
+    * I can view my servers in the sidebar 
+
+### View Direct Messages 
+
+* As a logged in user, I want to be able to view my "Direct Messages" server as the first option in the side bar. 
+* My "Direct Messages" server redirects to a page with each individual one-to-one server / direct message 
+  * While on any page of the site:
+    * My "Direct Messages" server always appears as the first option in my side bar 
+
+ 
 ### Placeholder
 ### Placeholder - testing testing testing 
 
