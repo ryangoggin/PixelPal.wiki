@@ -55,8 +55,12 @@
 ### Placeholder
 ### Placeholder
 
-# Emojis
-### Placeholder
-### Placeholder
-### Placeholder
+# Emojis / Reaction
+### Read all emojis
+* As a logged in user, I want to click on a button and see all emojis available to me to input in chat or as a reaction. 
+### Create a reaction with an emoji
+* As a logged in user, I want to click on an emoji within the read-emoji menu and create a reaction on any message
+* As a logged in user, I want to be able to input an emoji into a message 
+### Remove an emoji reaction 
+* As a logged in user, I want to be able to remove an emoji from my messages by clicking on the reaction. 
 
