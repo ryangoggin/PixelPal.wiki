@@ -46,6 +46,10 @@
   * I can view my servers in the sidebar 
 
 ### View a Server 
+* As a logged in user, I want to be able to view all my servers in a side bar. 
+  * The servers show their uploaded icon image. If no image is provided, I want a default image to appear. 
+* While on any page of the site: 
+  * The server side bar remains present 
 
 ### View Direct Messages 
 
