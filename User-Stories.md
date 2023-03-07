@@ -36,7 +36,7 @@
       * So that I can easily log out to keep my information secure.
 
 # Server
-### Create a server 
+### Create a Server 
 
 * As a logged in user, I want to be able to create a server via a "+" button in the side bar. This opens a form with options to select the type of server to create. 
   * When I don't provide a valid type and name for my server, the "Create" button remains disabled 
@@ -44,6 +44,8 @@
 * If I don't provide an image for my new server, a default image is used. 
 * While on any page of the site:
   * I can view my servers in the sidebar 
+
+### View a Server 
 
 ### View Direct Messages 
 
@@ -55,8 +57,14 @@
  
 ### Edit a Server 
 * As a logged in unauthorized user, I am unable to view "Server Settings" 
-* As a logged in authorized user, I am able to select "Server Settings" from a menu. The menu appears when right-clicking on my server icon
+* As a logged in authorized user, I am able to select "Server Settings" from a menu to edit my server. The menu appears when right-clicking on my server icon
+
 ### Delete a Server 
+* As a logged in unauthorized user, I am unable to view "Server Settings" 
+* As a logged in authorized user, I am able to select "Server Settings" from a menu. The menu appears when right-clicking on my server icon. 
+  * Under "Server Settings," I can click a button which opens a form to delete my server. 
+    * The form's delete button remains disabled until I match the server name that needs to be deleted. 
+
 
 
 # Channel
