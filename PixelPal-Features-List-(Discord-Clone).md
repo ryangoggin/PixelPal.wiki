@@ -29,6 +29,6 @@ PixelPal, a Discord clone, is a website for users to communicate, interact, and 
 * Read message 
 
 ## 5. Emojis/Reactions 
-* Get all emojis 
-* Create a reaction 
-* Remove a reaction 
+* Logged in user can get all emoji reactions when clicking on a button on a message  
+* Logged in user can post an emoji reaction on a message 
+* Logged in user can remove a reaction on the message 
