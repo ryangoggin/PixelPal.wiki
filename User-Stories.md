@@ -39,8 +39,11 @@
 ### Create a server 
 
 * As a logged in user, I want to be able to create a server via a "+" button in the side bar. This opens a form with options to select the type of server to create. 
-  * While on any page of the site:
-    * I can view my servers in the sidebar 
+  * When I don't provide a valid type and name for my server, the "Create" button remains disabled 
+* When I create a new server, it is added first to my list of servers, after "Direct Messages" (see below). 
+* If I don't provide an image for my new server, a default image is used. 
+* While on any page of the site:
+  * I can view my servers in the sidebar 
 
 ### View Direct Messages 
 
@@ -50,8 +53,10 @@
     * My "Direct Messages" server always appears as the first option in my side bar 
 
  
-### Placeholder
-### Placeholder - testing testing testing 
+### Edit a Server 
+* As a logged in unauthorized user, I am unable to view "Server Settings" 
+* As a logged in authorized user, I am able to select "Server Settings" from a menu. The menu appears when right-clicking on my server icon
+### Delete a Server 
 
 
 # Channel
