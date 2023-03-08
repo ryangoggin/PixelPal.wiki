@@ -15,6 +15,7 @@ PixelPal, a Discord clone, is a website for users to communicate, interact, and 
 * Logged in user can view all their servers in the Server Sidebar.
 * Logged in user can edit Server Settings. 
 * Logged in and authorize user can delete a Server. 
+* Logged in user can leave a server.
 
 ## 3. Channel
 * Logged in user can create channel within a server if they are a member of it. New channel will appear on the channel sidebar.
