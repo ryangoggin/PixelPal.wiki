@@ -2,7 +2,7 @@
 
 PixelPal, a Discord clone, is a website for users to communicate, interact, and share files with friends and communities.
 
-## 1. New account creation, log in, log out, and guest/demo login
+## 1. User
 
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
