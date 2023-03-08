@@ -17,10 +17,10 @@ PixelPal, a Discord clone, is a website for users to communicate, interact, and 
 * Logged in and authorize user can delete a Server. 
 
 ## 3. Channel
-* Create channel
-* Delete channel
-* Update channel 
-* Read channel 
+* Logged in user can create channel within a server if they are a member of it. New channel will appear on the channel sidebar.
+* Logged in user can delete channel within a server if they created a member of it. 
+* Logged in user can update channel info if they are an authorized member of the server. 
+* Logged in user can read channel info and messages if they are a member of the server.
 
 ## 4. Messaging 
 * Logged in user can create a message within a channel/ direct message
@@ -29,6 +29,6 @@ PixelPal, a Discord clone, is a website for users to communicate, interact, and 
 * Logged in user can read messages in their servers/ direct messages 
 
 ## 5. Emojis/Reactions 
-* Logged in user can get all emoji reactions when clicking on a button on a message  
-* Logged in user can post an emoji reaction on a message 
-* Logged in user can remove a reaction on the message 
+* Logged in user can get all emoji reactions when clicking on a button on a message in DM or server/channel chat
+* Logged in user can post an emoji reaction on any message in DM or server/channel chat
+* Logged in user can remove their own reaction on any message in DM or server/channel chat
