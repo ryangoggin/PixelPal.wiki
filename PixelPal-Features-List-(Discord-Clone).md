@@ -23,10 +23,10 @@ PixelPal, a Discord clone, is a website for users to communicate, interact, and 
 * Read channel 
 
 ## 4. Messaging 
-* Create message
-* Delete message
-* Update message 
-* Read message 
+* Logged in user can create a message within a channel/ direct message
+* Logged in user can delete their messages within a channel/ direct message
+* Logged in user can update their messages within a channel/ direct message 
+* Logged in user can read messages in their servers/ direct messages 
 
 ## 5. Emojis/Reactions 
 * Logged in user can get all emoji reactions when clicking on a button on a message  
