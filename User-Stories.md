@@ -125,3 +125,6 @@
 
 * As a logged in user, I want to be able to remove an emoji from my messages by clicking on the reaction. 
 
+### Bonus - Create an emoji 
+* As a logged in user, I want to be able to upload an image for an emoji for personal use in reactions. (AWS)
+
