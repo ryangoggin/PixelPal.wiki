@@ -46,6 +46,7 @@
   * I can view my servers in the sidebar 
 
 ### View a Server 
+
 * As a logged in user, I want to be able to view all my servers in a side bar. 
   * The servers show their uploaded icon image. If no image is provided, I want a default image to appear. 
 * While on any page of the site: 
@@ -58,12 +59,13 @@
   * While on any page of the site:
     * My "Direct Messages" server always appears as the first option in my side bar 
 
- 
 ### Edit a Server 
+
 * As a logged in unauthorized user, I am unable to view "Server Settings" 
 * As a logged in authorized user, I am able to select "Server Settings" from a menu to edit my server. The menu appears when right-clicking on my server icon
 
 ### Delete a Server 
+
 * As a logged in unauthorized user, I am unable to view "Server Settings" 
 * As a logged in authorized user, I am able to select "Server Settings" from a menu. The menu appears when right-clicking on my server icon. 
   * Under "Server Settings," I can click a button which opens a form to delete my server. 
@@ -72,11 +74,19 @@
 
 
 # Channel
-### Placeholder
-### Placeholder
-### Placeholder
-### Placeholder
+### View my Channels 
+* As a logged in user, I can view all the channels in my server once I select a specific server. 
 
+### Create a Channel 
+* As a logged in user, I want to be able to create a channel via a "+" button in my navigation bar. This opens a form with options to select the type of channel and name of my new channel.  
+  * When I don't provide a valid type and name for my server, the "Create Channel" button remains disabled 
+* When I create a new channel, it is appended the end of my list of channels.  
+
+### Update a Channel 
+* As a logged in and authorized user, I want to be able to update my channel settings.
+
+### Delete a Channel 
+* As a logged in and authorized user, I want to be able to delete my channel from within channel settings. 
 
 # Messaging
 ### Placeholder
