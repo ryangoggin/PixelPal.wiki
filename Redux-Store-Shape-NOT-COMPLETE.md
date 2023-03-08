@@ -41,7 +41,7 @@ store = {
    session: {
       user: {
          id: 1,
-         name: 'Demo'
+         username: 'Demo-Lition#1234'
       }
    },
    errors: [
