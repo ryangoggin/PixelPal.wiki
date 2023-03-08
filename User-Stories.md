@@ -35,6 +35,7 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
+
 # Server
 ### Create a Server 
 
@@ -72,34 +73,55 @@
     * The form's delete button remains disabled until I match the server name that needs to be deleted. 
 
 
-
 # Channel
-### View my Channels 
+### View my Channels
+ 
 * As a logged in user, I can view all the channels in my server once I select a specific server. 
 
 ### Create a Channel 
+
 * As a logged in user, I want to be able to create a channel via a "+" button in my navigation bar. This opens a form with options to select the type of channel and name of my new channel.  
   * When I don't provide a valid type and name for my server, the "Create Channel" button remains disabled 
 * When I create a new channel, it is appended the end of my list of channels.  
 
 ### Update a Channel 
+
 * As a logged in and authorized user, I want to be able to update my channel settings.
 
 ### Delete a Channel 
+
 * As a logged in and authorized user, I want to be able to delete my channel from within channel settings. 
 
 # Messaging
-### Placeholder
-### Placeholder
-### Placeholder
-### Placeholder
+### View Server and Direct Messages
+
+* As a logged in user, I can view all messages in all channels of servers I am a member of and in all of my direct messages.
+
+### Create a Message 
+
+* As a logged in user I want to be able to create messages in servers that I am a member or and in direct messages with my accepted friends.
+* Messages show up for other users that can view it right after it has been sent (Live Chat).
+
+### Update a Message
+
+* As a logged in and authorized user, I want to be able to edit messages that I created in servers I am a member of and direct messages.
+
+### Delete a Message
+
+* As a logged in and authorized user, I want to be able to delete messages that I created in servers I am a member of and direct messages.
+
 
 # Emojis / Reaction
 ### Read all emojis
-* As a logged in user, I want to click on a button and see all emojis available to me to input in chat or as a reaction. 
+
+* As a logged in user, I want to click on a button and see all emojis available to me to input in chat or as a reaction.
+ 
 ### Create a reaction with an emoji
+
 * As a logged in user, I want to click on an emoji within the read-emoji menu and create a reaction on any message
 * As a logged in user, I want to be able to input an emoji into a message 
+
 ### Remove an emoji reaction 
+
 * As a logged in user, I want to be able to remove an emoji from my messages by clicking on the reaction. 
 
