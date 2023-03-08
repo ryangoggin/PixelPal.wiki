@@ -9,6 +9,7 @@ PixelPal, a Discord clone, is a website for users to communicate, interact, and 
 * Users can't use most features without logging in (like viewing servers/channels, messaging, reacting, and filesharing).
 * Logged in users are directed to their Direct Messages 'server' which displays their friends and all direct messages.
 * Logged out users are directed to a log-in page.
+* Logged in users can see pending friend requests in separate tab. Not included on friend's list unless the request is accepted. 
 
 ## 2. Server
 * Logged in user can create a new server. New server will appear first on the Server Sidebar, after Direct Messages.
@@ -24,7 +25,7 @@ PixelPal, a Discord clone, is a website for users to communicate, interact, and 
 * Logged in user can read channel info and messages if they are a member of the server.
 
 ## 4. Messaging 
-* Logged in user can create a message within a channel/ direct message
+* Logged in user can create a message within a channel/ direct message to friends
 * Logged in user can delete their messages within a channel/ direct message
 * Logged in user can update their messages within a channel/ direct message 
 * Logged in user can read messages in their servers/ direct messages 
@@ -33,3 +34,4 @@ PixelPal, a Discord clone, is a website for users to communicate, interact, and 
 * Logged in user can get all emoji reactions when clicking on a button on a message in DM or server/channel chat
 * Logged in user can post an emoji reaction on any message in DM or server/channel chat
 * Logged in user can remove their own reaction on any message in DM or server/channel chat
+* (Bonus) Logged in user can upload an image via AWS to create an emoji.
