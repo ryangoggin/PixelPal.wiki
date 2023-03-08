@@ -37,8 +37,8 @@ This web app uses the following API routes to dynamically update the page to cre
   * `DELETE /servers/:id` - delete a specific server by ID
 
 ## FriendList
-   * GET /friendlists - get all friend lists
-POST /friendlists - create a new friend list
-GET /friendlists/:id - get a specific friend list by ID
-PUT /friendlists/:id - update a specific friend list by ID
-DELETE /friendlists/:id - delete a specific friend list by ID
+   * `GET /friendlists` - get all friend lists
+   * `POST /friendlists` - create a new friend list
+   * `GET /friendlists/:id` - get a specific friend list by ID
+   * `PUT /friendlists/:id` - update a specific friend list by ID
+   * `DELETE /friendlists/:id` - delete a specific friend list by ID
