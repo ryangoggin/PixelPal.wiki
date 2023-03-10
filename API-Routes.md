@@ -9,6 +9,13 @@ This web app uses the following API routes to dynamically update the page to cre
    * `PUT /users/:id` - update a specific user by ID
    * `DELETE /users/:id` - delete a specific user by ID
 
+## Server
+  * `GET /servers` - get all servers
+  * `POST /servers` - create a new server
+  * `GET /servers/:id` - get a specific server by ID
+  * `PUT /servers/:id` - update a specific server by ID
+  * `DELETE /servers/:id` - delete a specific server by ID
+
 ## Channel
    * `GET /channels` - get all channels
    * `POST /channels` - create a new channel
@@ -28,13 +35,6 @@ This web app uses the following API routes to dynamically update the page to cre
    * `POST /emojis` - create a new emoji reaction
    * `GET /emojis/:id` - get a specific emoji reaction by ID
    * `DELETE /emojis/:id` - delete a specific emoji reaction by ID
-
-## Server
-  * `GET /servers` - get all servers
-  * `POST /servers` - create a new server
-  * `GET /servers/:id` - get a specific server by ID
-  * `PUT /servers/:id` - update a specific server by ID
-  * `DELETE /servers/:id` - delete a specific server by ID
 
 ## FriendList
    * `GET /friendlists` - get all friend lists
