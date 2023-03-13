@@ -1,6 +1,6 @@
 # Discord Screenshots
 
-## Login
+## Landing Page Login
 <img width="960" alt="image" src="https://user-images.githubusercontent.com/112151669/224584453-40435413-7c0b-447c-aa4c-0f9bf8da3a78.png">
 
 ## Login Validation Errors
@@ -12,8 +12,51 @@
 ## Register Validation Errors (leaving username, password, or month/day/year blank just disables continue button, no visual errors)
 ![image](https://user-images.githubusercontent.com/112151669/224584681-57a6a187-e5fd-4a6a-b19d-ec4b0cd76b71.png)
 
-## Landing page upon login (Friends channel in DM server)
+## Landing page upon login (Friends channel in DM server, remove Online and Blocked and land on All) (Bottom of servers side bar is not visible)
 ![image](https://user-images.githubusercontent.com/112151669/224585424-2af1264f-acb7-4627-8a1b-2ceb9dc3b07f.png)
+
+## Landing page upon login (Friends channel in DM server, remove Online and Blocked land on All) (Bottom of servers side bar visible)
+![image](https://user-images.githubusercontent.com/112151669/224586951-59915645-3422-49de-8ac1-a44cb7e3de5c.png)
+
+## Pending Friends
+![image](https://user-images.githubusercontent.com/112151669/224588331-a37d9f05-68eb-4e90-a895-0a0716bdcc67.png)
+
+## Add Friend
+![image](https://user-images.githubusercontent.com/112151669/224588440-c3a81895-83c5-4ce0-8bfe-808409609c05.png)
+
+## DM conversation w/ user who is friend
+![image](https://user-images.githubusercontent.com/112151669/224586510-68ec7b18-5224-44d3-aa89-3efb66017f74.png)
+
+## DM conversation w/ user who is not friend
+![image](https://user-images.githubusercontent.com/112151669/224586685-dc9805d4-9054-4a6a-b201-4c1ea552bd71.png)
+
+## Channel in a server
+![image](https://user-images.githubusercontent.com/112151669/224587210-fb764841-2815-4cc3-b96e-c38492d39f2b.png)
+
+## User profile modal (click on container holding user profile pic, user name, and tag)
+![image](https://user-images.githubusercontent.com/112151669/224587402-37c49d37-12de-4f30-834c-6cfa0fc8e57e.png)
+
+## User Settings (click on gear in next to profile modal button) (skip this and just do logout modal from profile modal above?)
+![image](https://user-images.githubusercontent.com/112151669/224587648-c3d7b879-6f27-4107-9be3-d109f86b5e24.png)
+
+## User Settings (scroll down left menu)
+![image](https://user-images.githubusercontent.com/112151669/224587700-3f0523b9-a31a-42f2-aff6-de788e114679.png)
+
+## User Settings (scroll down right menu)
+![image](https://user-images.githubusercontent.com/112151669/224587784-9c8d9e84-7ee6-4329-a604-7358ebf098b1.png)
+
+## User Setting Logout Modal
+![image](https://user-images.githubusercontent.com/112151669/224587878-603a2d56-8e1e-471e-8d7b-5fa1082d4dbf.png)
+
+
+
+
+
+
+
+
+
+
 
 
 
