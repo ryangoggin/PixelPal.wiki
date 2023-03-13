@@ -17,7 +17,7 @@ store = {
       }
    },
    servers: {
-      1: {
+      [serverId]: {
          id: 1,
          ownerId: 1,
          name: "Server",
@@ -29,7 +29,18 @@ store = {
              name: "Channel",
              description: "This is a channel",
              messages: {
-               [messageId]: messageData
+               [messageId]: {
+                 id: 1,
+                 content: "This is a message",
+                 timestamp: 2023-03-12 12:00:00.000000,
+                 reactions: [
+                   [reactionId]: {
+                     id: 1,
+                     userId: 1,
+                     emoji: <unicode for emoji>
+                   }
+                 ]
+               }
              }
            }
          },
