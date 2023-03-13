@@ -9,13 +9,13 @@
 ## Register /register
 ![image](https://user-images.githubusercontent.com/112151669/224584489-b6f148a9-8f83-483c-a93a-6ac78593b030.png)
 
-## Register Validation Errors (leaving username, password, or month/day/year blank just disables continue button, no visual errors)
+## Register Validation Errors (leaving username, password, or month/day/year blank just disables continue button, no visual errors) /register
 ![image](https://user-images.githubusercontent.com/112151669/224584681-57a6a187-e5fd-4a6a-b19d-ec4b0cd76b71.png)
 
-## Landing page upon login (Friends channel in DM server, remove Online and Blocked and land on All) (Bottom of servers side bar is not visible)
+## Landing page upon login (Friends channel in DM server, remove Online and Blocked and land on All) (Bottom of servers side bar is not visible) /channels/@me
 ![image](https://user-images.githubusercontent.com/112151669/224585424-2af1264f-acb7-4627-8a1b-2ceb9dc3b07f.png)
 
-## Landing page upon login (Friends channel in DM server, remove Online and Blocked land on All) (Bottom of servers side bar visible)
+## Landing page upon login (Friends channel in DM server, remove Online and Blocked land on All) (Bottom of servers side bar visible) /channels/@me
 ![image](https://user-images.githubusercontent.com/112151669/224586951-59915645-3422-49de-8ac1-a44cb7e3de5c.png)
 
 ## Pending Friends
