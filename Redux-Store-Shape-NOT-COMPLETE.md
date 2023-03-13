@@ -17,37 +17,40 @@ store = {
       }
    },
    servers: {
-      [serverId]: {
-         id: 1,
-         ownerId: 1,
-         name: "Server",
-         description: "This is a server",
-         serverPic: "<picture URL>",
-         channels: {
-           [channelId]: {
-             id: 1,
-             name: "Channel",
-             description: "This is a channel",
-             messages: {
-               [messageId]: {
-                 id: 1,
-                 content: "This is a message",
-                 timestamp: 2023-03-12 12:00:00.000000,
-                 reactions: [
-                   [reactionId]: {
-                     id: 1,
-                     userId: 1,
-                     emoji: <unicode for emoji>
-                   }
-                 ]
-               }
+     currentServer: {
+       id: 1,
+       ownerId: 1,
+       name: "Server",
+       description: "This is a server",
+       serverPic: "<picture URL>",
+       channels: {
+         [channelId]: {
+           id: 1,
+           name: "Channel",
+           description: "This is a channel",
+           messages: {
+             [messageId]: {
+               id: 1,
+               content: "This is a message",
+               timestamp: 2023-03-12 12:00:00.000000,
+               reactions: [
+                 [reactionId]: {
+                   id: 1,
+                   userId: 1,
+                   emoji: <unicode for emoji>
+                 }
+               ]
              }
            }
-         },
-         members: {
-           [memberId]: memberData
          }
-      }
+       },
+       members: {
+         [memberId]: memberData
+       }  
+     },
+     allUserServers: {
+       [serverId]: serverData 
+     }
    },
    session: {
       user: {
