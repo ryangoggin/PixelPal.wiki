@@ -48,12 +48,14 @@
 ## User Setting Logout Modal
 ![image](https://user-images.githubusercontent.com/112151669/224587878-603a2d56-8e1e-471e-8d7b-5fa1082d4dbf.png)
 
+## Create Reaction Button when Hover
+![Screen Shot 2023-03-13 at 3 22 05 PM](https://user-images.githubusercontent.com/115582936/224810753-8b7e8989-9bb7-4ad0-8064-94e17342d029.png)
 
+## Opens to reaction emoji menu 
+![Screen Shot 2023-03-13 at 3 23 39 PM](https://user-images.githubusercontent.com/115582936/224811123-068477bb-8d95-4041-8442-aeb2433577cf.png)
 
-
-
-
-
+# Creates a reaction below the message - if your own reaction it is highlighted 
+![Screen Shot 2023-03-13 at 3 24 28 PM](https://user-images.githubusercontent.com/115582936/224811372-a4e16c90-28c5-48a0-a9b6-3248d3acb079.png)
 
 
 
