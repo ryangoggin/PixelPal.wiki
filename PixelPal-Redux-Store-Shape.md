@@ -1,4 +1,4 @@
-# Example Redux State
+# PixelPal Redux State
 
 ```javascript
 store = {
