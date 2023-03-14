@@ -28,7 +28,7 @@
 ![image](https://user-images.githubusercontent.com/112151669/225150166-4609659d-8f7d-4a73-a244-536d762a3e52.png)
 
 ## DM conversation w/ user who is not friend
-![image](https://user-images.githubusercontent.com/112151669/224586685-dc9805d4-9054-4a6a-b201-4c1ea552bd71.png)
+![image](https://user-images.githubusercontent.com/112151669/225150595-79132be7-005c-4d43-8573-ebb5cc7aabbf.png)
 
 ## Resizing of a message < 1800 characters:
 ![image](https://user-images.githubusercontent.com/112151669/225148861-c9ab3115-79db-4196-8167-ffde1c7ede4c.png)
