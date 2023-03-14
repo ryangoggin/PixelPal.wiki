@@ -88,9 +88,9 @@ store = {
           emoji: '<unicode for emoji>',
           messageId: 2
         },
-    },
-  },
-},
+     },
+   },
+ },
   
 
   emojis: {
