@@ -30,6 +30,15 @@
 ## DM conversation w/ user who is not friend
 ![image](https://user-images.githubusercontent.com/112151669/224586685-dc9805d4-9054-4a6a-b201-4c1ea552bd71.png)
 
+## Resizing of a message < 1800 characters:
+![image](https://user-images.githubusercontent.com/112151669/225148861-c9ab3115-79db-4196-8167-ffde1c7ede4c.png)
+
+## Resizing of message input over 1800 characters and under 2000 characters:
+![image](https://user-images.githubusercontent.com/112151669/225148410-aaaf3fde-76ec-4744-b83d-d493754fbbfc.png)
+
+## Typing out a message > 2000 characters:
+![image](https://user-images.githubusercontent.com/112151669/225148006-2d383235-565d-4d24-af06-dde08fc76f22.png)
+
 ## Channel in a server
 ![image](https://user-images.githubusercontent.com/112151669/224587210-fb764841-2815-4cc3-b96e-c38492d39f2b.png)
 
