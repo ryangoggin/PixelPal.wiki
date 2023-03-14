@@ -25,7 +25,7 @@
 ![image](https://user-images.githubusercontent.com/112151669/224588440-c3a81895-83c5-4ce0-8bfe-808409609c05.png)
 
 ## DM conversation w/ user who is friend
-![image](https://user-images.githubusercontent.com/112151669/224586510-68ec7b18-5224-44d3-aa89-3efb66017f74.png)
+![image](https://user-images.githubusercontent.com/112151669/225150166-4609659d-8f7d-4a73-a244-536d762a3e52.png)
 
 ## DM conversation w/ user who is not friend
 ![image](https://user-images.githubusercontent.com/112151669/224586685-dc9805d4-9054-4a6a-b201-4c1ea552bd71.png)
