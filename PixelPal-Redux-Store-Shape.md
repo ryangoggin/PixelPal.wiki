@@ -61,6 +61,7 @@ store = {
   messages: {
     [messageId]: {
       id: 1,
+      senderId: 1,
       content: "This is a message",
       timestamp: 2023-03-12 12:00:00.000000, 
       reactions: {
@@ -79,6 +80,7 @@ store = {
     }, 
     [messageId]: {
       id: 2,
+      senderId: 1,
       content: "This is a message 2",
       timestamp: 2023-03-12 12:00:00.000000, 
       reactions: {
