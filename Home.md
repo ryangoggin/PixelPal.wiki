@@ -3,7 +3,7 @@
 ## [User Stories](https://github.com/ryangoggin/PixelPal/wiki/User-Stories)
 List of user stories for each feature.
 
-## [Backend Routes](https://github.com/ryangoggin/PixelPal/wiki/API-Routes)
+## [Backend Routes](https://github.com/ryangoggin/PixelPal/wiki/Backend-Routes)
 Backend Routes used in this project.
 
 ## [DB Schema](https://github.com/ryangoggin/PixelPal/wiki/PixelPal-Database-Schema)
