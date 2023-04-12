@@ -4,8 +4,10 @@
 List of user stories for each feature.
 
 ## [Backend Routes](https://github.com/ryangoggin/PixelPal/wiki/API-Routes)
+Backend Routes used in this project.
+
 ## [DB Schema](https://github.com/ryangoggin/PixelPal/wiki/PixelPal-Database-Schema)
-Schema of the PostgreSQL DB and Backend Routes used in this project.
+Schema of the PostgreSQL DB used in this project.
 
 ## [Features](https://github.com/ryangoggin/PixelPal/wiki/PixelPal-Features-List)
 List of features needed for the minimum viable product, MVP.
